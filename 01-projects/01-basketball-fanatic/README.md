@@ -32,6 +32,9 @@ YouTube basketball videos featuring Filipino players from:
 ## 3. Data Pipeline
 YouTube API -> Python (Extract) -> Python (Transform / Clean) -> SQL (Load / Store) -> Python (Analyze) -> Dashboard
 
+<img width="1168" height="2064" alt="update-the-image" src="https://github.com/user-attachments/assets/73533fa8-11de-4308-94b7-16566f0fb452" />
+*Figure 1: Data Pipeline - YouTube API to Streamlit Dashboard (2021-2025)*
+
 ## 4. Dataset Design
 
 ### Table 1: youtube_videos (Main Table)
