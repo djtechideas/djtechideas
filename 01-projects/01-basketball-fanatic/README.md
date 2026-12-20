@@ -3,7 +3,7 @@
 ## Title
 Are Filipinos Really Fanatic About Basketball? A Data Engineering Analysis of YouTube Engagement on Filipino Basketball Players in PBA, Gilas, B League, KBL, and 【entity-NBA¦canonical_name=NBA】 (2021-2025)
 
-**Submitted by:** Junesther B. Natividad (djtechideas)
+**Submitted by:** Engr. Junesther B. Natividad (djtechideas)
 **Course:** BS Computer Engineering
 **Subject:** Data Engineering Practitioner
 **Location:** San Manuel, Isabela, Philippines
