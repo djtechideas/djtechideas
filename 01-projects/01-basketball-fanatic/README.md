@@ -1,4 +1,4 @@
-# 🏀 Project 01: Basketball Fanatic
+# 🏀 Project 01: Are Filipinos Really Basketball Fanatic?
 
 ## Title
 Are Filipinos Really Fanatic About Basketball? A Data Engineering Analysis of YouTube Engagement on Filipino Basketball Players in PBA, Gilas, B League, KBL, and 【entity-NBA¦canonical_name=NBA】 (2021-2025)
