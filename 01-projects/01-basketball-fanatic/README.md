@@ -166,3 +166,11 @@ No sample data included.
 ## Author
 Junesther B. Natividad (djtechideas)
 San Manuel, Isabela, Philippines
+
+---
+
+## © Copyright
+
+Copyright © 2026 Junesther B. Natividad (djtechideas). All Rights Reserved.
+
+This project, including documentation, code, dataset design, and analysis, was created by the author for education and awareness. No part of this project may be copied, reproduced, or distributed without written permission from the author.
