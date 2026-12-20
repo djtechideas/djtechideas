@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Junesther B. Natividad</h1>
-<h3 align="center">Computer Engineer | Teacher | Data Engineering | Cybersecurity</h3>
+<h3 align="center">Computer Engineer | Teacher | Data Engineering | Cybersecurity | Networks | Safety</h3>
 
 <p align="center">
 15+ Years Tech Support | 5+ Years Teacher | Ex-OFW | Masters Holder<br>
@@ -10,7 +10,7 @@ San Manuel, Isabela, Philippines
 ---
 
 ## What I Do
-I build Data Engineering projects using **100% Public Free Data, No Letter, No API Key** - for awareness, education, and community.
+I build Data Engineering projects using **100% Public Free Data** - for awareness, education, and community.
 
 ## 📁 My Projects - Organized
 
@@ -31,7 +31,7 @@ I build Data Engineering projects using **100% Public Free Data, No Letter, No A
 - [06-admin-and-career-overseas](06-admin-and-career-overseas/)
 
 ## 🛠 Tools I Use
-Python | pandas | DuckDB | Flask | Streamlit | Plotly | SQL | GitHub | Open-Meteo
+Python | PHP | Java | TypeScript | SQL | pandas | DuckDB | Flask | Streamlit | Plotly | REST API | Postman | Open-Meteo | GitHub | Docker | Linux | ChatGPT | Meta AI | Claude | Gemini | Muse
 
 ## 📊 My 2 Complete Projects
 - **PAGASA:** From 72.88% (2021) to 83.01% (2025), Error 27% to 16%
