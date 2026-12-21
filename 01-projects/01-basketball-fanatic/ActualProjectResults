@@ -1,154 +1,21 @@
-# 🏀 Actual Project Results
-
-## Basketball Fanatic: Filipino Basketball Players Around the World (2021-2025)
-
-© 2026 Junesther B. Natividad (djtechideas). All rights reserved.
-
----
-
-## Introduction
-
-Are Filipinos really basketball fanatics?
-
-This project answers that question using actual data, not opinion.
-Using the YouTube Data API v3, I extracted videos of Filipino
-basketball players playing in different leagues around the world,
-cleaned and transformed the data using Python and Pandas, stored
-it in SQLite, performed sentiment analysis using TextBlob, and
-visualized the results using Streamlit and Plotly.
-
-The study covers Filipino players in the 【entity-B.League¦canonical_name=B.League】 in Japan,
-KBL in Korea, NBA and G-League in the United States, PBA and
-Gilas Pilipinas in the Philippines, UAAP, NCAA, MPBL, and
-Gilas Pilipinas Women. Each player was searched individually
-so that no Filipino player would be buried in the results.
-
----
-
-## Actual Results Summary
-
-| Metric | Actual Result |
-|---|---|
-| Videos analyzed | 550 |
-| Total views | 577,982,197 |
-| Total likes | 7,620,239 |
-| Average engagement rate | 1.11% |
-| Period covered | 2021-2025 |
-| Data source | YouTube Data API v3 |
-| Leagues covered | 【entity-B.League¦canonical_name=B.League】 Japan, KBL Korea, NBA/G-League, PBA/Gilas, UAAP/NCAA/MPBL, Gilas Women |
-
----
-
 ## Dashboard Overview
 
-![Dashboard Overview](docs/images/dashboard-overview.png)
-
----
+![Result 1](docs/images/result-1.png)
 
 ## Total Views per League
 
-![Total Views per League](docs/images/views-per_league.png)
+![Result 2](docs/images/result-2.png)
 
-Filipino fans follow Filipino players wherever they play.
-Interest is not limited to local leagues like PBA and UAAP.
-Foreign leagues such as 【entity-B.League¦canonical_name=B.League】 in Japan and KBL in Korea
-also attract strong attention because Filipino players are there.
-
----
+![Result 2a](docs/images/result-2a.png)
 
 ## Top Filipino Players by Views
 
-![Top Filipino Players by Views](docs/images/views_per_player.png)
-
-A small number of well-known Filipino players account for a
-large share of the total views. Established names attract the
-most attention, while younger and emerging players continue
-to build their audience.
-
----
+![Result 3](docs/images/result-3.png)
 
 ## Total Views per Year
 
-![Total Views per Year](docs/images/views_per_year.png)
-
-Basketball interest remained strong from 2021 to 2025.
-Older videos had more time to accumulate views, while newer
-videos continue to gain views quickly, showing sustained
-interest in Filipino basketball content.
-
----
+![Result 4](docs/images/result-4.png)
 
 ## Sentiment Distribution
 
-![Sentiment Distribution](docs/images/sentiment.png)
-
-Most video titles and descriptions use positive and exciting
-language such as "highlights", "best", "amazing", and "top".
-This style helps attract clicks and views from basketball fans.
-
----
-
-## Top 10 Most Viewed Videos
-
-![Top 10 Most Viewed Videos](docs/images/top-10-videos.png)
-
----
-
-## Conclusion: Are Filipinos Really Basketball Fanatics?
-
-Yes, but with an important nuance: Filipinos are basketball
-fanatics in watching, not necessarily in engaging.
-
-Based on 550 YouTube videos from 2021 to 2025, Filipino
-basketball content accumulated **577,982,197 total views**
-and **7,620,239 total likes**. What makes this significant
-is that the interest does not stop at local basketball.
-Filipino fans follow Filipino players wherever they play
-in the world, in Japan, Korea, the United States, and at home.
-Fan loyalty follows the player, not just the league or the team.
-
-However, the average engagement rate is only **1.11%**.
-For every 100 views, only about 1 viewer likes or comments.
-Most fans watch passively. They consume highlights, follow
-games, and stay updated, but they do not always interact
-with the content online.
-
-Therefore, Filipinos can be described as **high-volume,
-passive basketball fanatics**: extremely interested in
-watching basketball, especially when Filipino players are
-involved, but less active in online engagement compared
-to their actual viewing behavior.
-
----
-
-## Recommendations
-
-1. Include video comments in sentiment analysis.
-2. Compare basketball with volleyball, boxing, and other sports.
-3. Add channel subscriber count and channel growth analysis.
-4. Schedule automatic extraction to monitor trending videos.
-5. Deploy the Streamlit dashboard online.
-
----
-
-## Tools Used
-
-| Tool | Purpose |
-|---|---|
-| Python | Data extraction and processing |
-| YouTube Data API v3 | Data source |
-| Pandas | Data cleaning and transformation |
-| SQLite and SQL | Data storage and analysis |
-| TextBlob | Sentiment analysis |
-| Streamlit and Plotly | Dashboard and visualization |
-| Matplotlib | Chart images for GitHub |
-
----
-
-© 2026 Junesther B. Natividad (djtechideas). All rights reserved.
-
-This documentation and the accompanying code were developed
-for portfolio and educational purposes. Unauthorized copying,
-distribution, or commercial use of this project, in whole or
-in part, is prohibited without prior written permission
-from the author.
+![Result 5](docs/images/result-5.png)
