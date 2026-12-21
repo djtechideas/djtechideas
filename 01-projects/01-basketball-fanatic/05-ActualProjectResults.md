@@ -38,7 +38,7 @@ so that no Filipino player would be buried in the results.
 
 <img width="1289" height="797" alt="Result 4" src="https://github.com/user-attachments/assets/84165739-2ffe-45fb-8cf2-1b122730aa60" />
 
-# $${\color{orange}Based \space on \space 550 \space YouTube \space videos \space of \space Filipino \space basketball \space players \space from \space 2021 \space to \space 2025, \space the \space data \space strongly \space suggests \space that \space Filipinos \space are \space indeed \space basketball \space fanatics.}$$
+$${\color{orange} \text{Based on 550 YouTube videos of Filipino basketball players from 2021 to 2025,} \\ \text{the data strongly suggests that Filipinos are indeed basketball fanatics.}}$$
 
 
 These videos accumulated 577,982,197 total views and 7,620,239 total likes across leagues such as the B.League in Japan, KBL in Korea, NBA/G-League, PBA/Gilas, and UAAP/NCAA/MPBL.
