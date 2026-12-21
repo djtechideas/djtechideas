@@ -41,13 +41,13 @@ No sample data is included. All definitions are for real data collection by the 
 
 **publish_year:** 2021 | 2022 | 2023 | 2024 | 2025
 
-**fanatic_level:** (**engagement_level:**)
+**fanatic_level: (**engagement_level:**)
 - Highly Fanatic = engagement_rate 3.00 and above
 - Fanatic = engagement_rate 1.50 to 2.99
 - Moderate Interest = engagement_rate 0.80 to 1.49
 - Low Interest = engagement_rate below 0.80
 
-**fanatic_level (based on views):**
+**fanatic_level (based on views):
 
 - Highly Fanatic = 1,000,000 views and above per video
 - Fanatic = 500,000 to 999,999 views per video
