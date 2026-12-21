@@ -40,6 +40,8 @@ so that no Filipino player would be buried in the results.
 
 > [!IMPORTANT]
 ### 🟠 Based on 550 YouTube videos of Filipino basketball players from 2021 to 2025, the data strongly suggests that Filipinos are indeed basketball fanatics.
+$${\color{orange} \text{ ###🟠Based on 550 YouTube videos of Filipino basketball players from 2021 to 2025,} \\ \text{the data strongly suggests that Filipinos are indeed basketball fanatics.}}$$
+
 
 These videos accumulated 577,982,197 total views and 7,620,239 total likes across leagues such as the B.League in Japan, KBL in Korea, NBA/G-League, PBA/Gilas, and UAAP/NCAA/MPBL. With an average of 1,050,877 views per video, Filipino basketball content falls under the Highly Fanatic level based on viewing volume.
 
