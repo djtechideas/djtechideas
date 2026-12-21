@@ -1,4 +1,4 @@
-# Chapter 5: Results and Conculsion
+# Chapter 5: Results and Conclusion
 
 Are Filipinos really basketball fanatics?
 
