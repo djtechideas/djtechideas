@@ -39,7 +39,7 @@ so that no Filipino player would be buried in the results.
 <img width="1289" height="797" alt="Result 4" src="https://github.com/user-attachments/assets/84165739-2ffe-45fb-8cf2-1b122730aa60" />
 
 > [!IMPORTANT]
-### 🟠 Based on 550 YouTube videos of Filipino basketball players from 2021 to 2025, the data strongly suggests that Filipinos are indeed basketball fanatics.
+### 🟠 
 $${\color{orange} \text{Based on 550 YouTube videos of Filipino basketball players from 2021 to 2025,} \\ \text{the data strongly suggests that Filipinos are indeed basketball fanatics.}}$$
 
 
