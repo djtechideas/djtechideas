@@ -1,0 +1,62 @@
+# 🏀 Actual Project Results
+
+## Basketball Fanatic: Filipino Basketball Players Around the World (2021-2025)
+
+© 2026 Junesther B. Natividad (djtechideas). All rights reserved.
+
+---
+
+## Introduction
+
+Are Filipinos really basketball fanatics?
+
+This project answers that question using actual data, not opinion.
+Using the YouTube Data API v3, I extracted videos of Filipino
+basketball players playing in different leagues around the world,
+cleaned and transformed the data using Python and Pandas, stored
+it in SQLite, performed sentiment analysis using TextBlob, and
+visualized the results using Streamlit and Plotly.
+
+The study covers Filipino players in the B.League in Japan,
+KBL in Korea, NBA and G-League in the United States, PBA and
+Gilas Pilipinas in the Philippines, UAAP, NCAA, MPBL, and
+Gilas Pilipinas Women. Each player was searched individually
+so that no Filipino player would be buried in the results.
+
+## Actual Results Summary
+
+| Metric | Actual Result |
+|---|---|
+| Videos analyzed | 550 |
+| Total views | 577,982,197 |
+| Total likes | 7,620,239 |
+| Average engagement rate | 1.11% |
+| Period covered | 2021-2025 |
+| Data source | YouTube Data API v3 |
+| Leagues covered | B.League Japan, KBL Korea, NBA/G-League, PBA/Gilas, UAAP/NCAA/MPBL, Gilas Women |
+
+## What This File Contains
+
+This file presents the actual results of the project, including:
+
+1. Total views per league
+2. Top Filipino players by total views
+3. Views per year from 2021 to 2025
+4. Sentiment distribution of video titles and descriptions
+5. Top 10 most viewed videos
+6. Conclusion: Are Filipinos really basketball fanatics?
+
+## Initial Finding
+
+With 550 videos reaching more than **577 million views**,
+the data shows that interest in Filipino basketball players
+extends far beyond the Philippines. Filipino fans follow their
+players in Japan, Korea, the United States, and at home.
+
+However, with an average engagement rate of only **1.11%**,
+most viewers watch passively instead of liking or commenting.
+
+**Filipinos are high-volume, passive basketball fanatics:
+they watch a lot, wherever their players play.**
+
+---
