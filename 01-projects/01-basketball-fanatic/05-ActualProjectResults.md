@@ -38,16 +38,14 @@ so that no Filipino player would be buried in the results.
 
 <img width="1289" height="797" alt="Result 4" src="https://github.com/user-attachments/assets/84165739-2ffe-45fb-8cf2-1b122730aa60" />
 
-$${\color{orange} \text{Based on 550 YouTube videos of Filipino basketball players from 2021 to 2025,} \\ \text{the data strongly suggests that Filipinos are indeed basketball fanatics.}}$$
+$${\color{orange} \text{Based on 550 YouTube videos of Filipino basketball players from 2021 to 2025, the data strongly suggests that Filipinos are indeed basketball fanatics.}}$$
 
-
-These videos accumulated 577,982,197 total views and 7,620,239 total likes across leagues such as the B.League in Japan, KBL in Korea, NBA/G-League, PBA/Gilas, and UAAP/NCAA/MPBL.
+These videos accumulated 577,982,197 total views and 7,620,239 total likes across leagues such as the B.League in Japan, KBL in Korea, NBA/G-League, PBA/Gilas, and UAAP/NCAA/MPBL. With an average of 1,050,877 views per video, Filipino basketball content falls under the Highly Fanatic level based on viewing volume.
 
 What makes this significant is that the interest does not stop at local basketball. Filipino fans follow Filipino players wherever they play in the world. Even in foreign leagues like Japan and Korea, videos of players such as Kai Sotto, Dwight Ramos, and SJ Belangel attract massive attention, showing that fan loyalty follows the player, not just the league or the team.
 
-However, the average engagement rate is only 1.11%. This means that for every 100 views, only about 1 viewer likes or comments. Most fans watch passively. They consume highlights, follow games, and stay updated, but they do not always interact with the content online.
+However, the average engagement rate is only 1.11%, which falls under Moderate Engagement. This means that for every 100 views, only about 1 viewer likes or comments. Most fans watch passively. They consume highlights, follow games, and stay updated, but they do not always interact with the content online.
 
-Therefore, Filipinos can be described as high-volume, passive basketball fanatics: extremely interested in watching basketball, especially when Filipino players are involved, but less active in online engagement compared to their actual viewing behavior.
-
+Therefore, Filipinos can be described as high-volume, passive basketball fanatics: Highly Fanatic in watching, but Moderate in engaging. They are extremely interested in basketball, especially when Filipino players are involved, but less active in online engagement compared to their actual viewing behavior.
 
 © 2026 Junesther B. Natividad (djtechideas). All rights reserved.
